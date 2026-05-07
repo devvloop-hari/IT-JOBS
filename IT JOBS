@@ -1,0 +1,74 @@
+{
+  "basics": {
+    "name": "Harish Balasubramani",
+    "label": "Algorithmic Trader & Fintech Specialist",
+    "email": "hari.stockvice@gmail.com",
+    "phone": "+44 7423 134945",
+    "location": {
+      "city": "Sheffield"
+    },
+    "summary": "Experienced in FX and digital-asset markets with hands-on work in trading operations, options, and OTC environments across EMEA. Skilled in Python and MQL5 for algorithmic system design, backtesting, and optimisation. Strong grasp of asset management, RWA, and SLA metrics, focused on data-driven strategy design and process automation."
+  },
+
+  "skills": [
+    { "keywords": ["FX & Crypto", "MQL5", "MetaTrader 5", "Backtesting", "Optimisation"] },
+    { "keywords": ["Python", "Rust (basic)", "API Integration (REST)", "SQL"] },
+    { "keywords": ["Data ETL", "Performance Metrics", "Risk Management"] },
+    { "keywords": ["AWS", "VPS", "Automation"] },
+    { "keywords": ["FX", "Futures", "Options", "Digital Assets"] },
+    { "keywords": ["Collaboration", "Communication", "Problem Solving"] }
+  ],
+
+  "work": [
+    {
+      "name": "ZISHI",
+      "position": "Junior Trader (Internship)",
+      "startDate": "2024-08",
+      "endDate": "2024-10",
+      "summary": "Supported trading operations in digital assets, FX, and options; contributed to data-driven strategy development and risk management.",
+      "highlights": [
+        "Monitored market performance and executed simulated trades aligned with desk SLAs.",
+        "Collaborated with senior traders to refine algorithmic logic and risk-control parameters."
+      ]
+    },
+    {
+      "name": "Code Neptune Technologies",
+      "position": "Administrative Assistant",
+      "startDate": "2024-10",
+      "endDate": "2026-04",
+      "summary": "Provided administrative and office support, assisting with daily operations, documentation, and communication tasks to ensure smooth workflow across teams.",
+      "highlights": [
+        "Managed data entry, filing systems, and document organisation with high accuracy.",
+        "Handled emails, scheduling, and coordination of meetings for team members.",
+        "Supported internal communication between departments and assisted in daily administrative tasks.",
+        "Maintained confidentiality and ensured proper handling of sensitive information."
+      ]
+    }
+  ],
+
+
+  "education": [
+    {
+      "institution": "Sheffield Hallam University",
+      "location": "Sheffield, United Kingdom",
+      "studyType": "MSc",
+      "area": "Global Financial Trading",
+      "startDate": "2024-01",
+      "endDate": "2025-05"
+    },
+    {
+      "institution": "Kalinga University",
+      "location": "Raipur, India",
+      "studyType": "BEng",
+      "area": "Mechanical Engineering",
+      "startDate": "2017-07",
+      "endDate": "2021-08"
+    }
+  ],
+
+  "certificates": [
+    { "name": "Bloomberg Market Concepts (BMC)" },
+    { "name": "Python Programming – Besant Technologies" },
+    { "name": "NCFM Technical Analyst – NSE India" }
+  ]
+}
